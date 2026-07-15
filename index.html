@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vidit Pandey | Portfolio</title>
+    <meta
+      name="description"
+      content="Personal portfolio website for Vidit Pandey showcasing skills, projects, and contact information."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a class="brand" href="#home">Vidit Pandey</a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero section">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow">Aspiring Web Developer</p>
+            <h1>Building clean, modern web experiences.</h1>
+            <p class="hero-text">
+              I am Vidit Pandey, a passionate learner focused on front-end development,
+              responsive design, and creating impactful digital experiences.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#contact" id="hireBtn">Hire Me</a>
+              <a class="btn btn-secondary" href="#projects">See Projects</a>
+            </div>
+          </div>
+          <div class="hero-image">
+            <img src="images/hero.svg" alt="Illustration of a developer working on a laptop" />
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section about-section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">About Me</p>
+            <h2>Who I am</h2>
+          </div>
+          <div class="about-grid">
+            <div>
+              <p>
+                I am currently building my skills in HTML, CSS, JavaScript, and modern web design.
+                I enjoy turning ideas into polished, usable interfaces and constantly improving
+                my problem-solving and coding abilities.
+              </p>
+              <p>
+                My interests include technology, design systems, user experience, and creating
+                projects that solve real-world problems.
+              </p>
+            </div>
+            <div class="about-card">
+              <h3>Quick Facts</h3>
+              <ul>
+                <li><strong>Education:</strong> B.Tech in Computer Science</li>
+                <li><strong>Experience:</strong> Internship and hands-on web projects</li>
+                <li><strong>Career Goal:</strong> Become a skilled front-end developer</li>
+                <li><strong>Interests:</strong> Coding, UI design, learning new tools</li>
+              </ul>
+              <button class="btn btn-secondary more-btn" type="button">More About Me</button>
+              <p class="extra-info" id="extraInfo" hidden>
+                I love collaborating, learning from feedback, and improving every project I work on.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects-section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Projects</p>
+            <h2>Selected Work</h2>
+          </div>
+          <div class="projects-grid">
+            <article class="project-card">
+              <img src="images/project-1.svg" alt="Project preview for an e-commerce landing page" />
+              <div class="project-content">
+                <h3>Landing Page Design</h3>
+                <p>A responsive product landing page crafted with clean layout and modern styling.</p>
+                <p><strong>Tech:</strong> HTML, CSS</p>
+                <a href="#" target="_blank" rel="noopener noreferrer">View Project</a>
+              </div>
+            </article>
+            <article class="project-card">
+              <img src="images/project-2.svg" alt="Project preview for a student dashboard" />
+              <div class="project-content">
+                <h3>Student Dashboard</h3>
+                <p>An interactive dashboard featuring cards, stats, and simple UI components.</p>
+                <p><strong>Tech:</strong> HTML, CSS, JavaScript</p>
+                <a href="#" target="_blank" rel="noopener noreferrer">View Project</a>
+              </div>
+            </article>
+            <article class="project-card">
+              <img src="images/project-3.svg" alt="Project preview for a portfolio website" />
+              <div class="project-content">
+                <h3>Portfolio Website</h3>
+                <p>A personal portfolio built to showcase experience, projects, and contact details.</p>
+                <p><strong>Tech:</strong> HTML, CSS, JavaScript</p>
+                <a href="#" target="_blank" rel="noopener noreferrer">View Project</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section skills-section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Skills</p>
+            <h2>Tools and technologies</h2>
+          </div>
+          <div class="skills-list">
+            <span>C</span>
+            <span>C++</span>
+            <span>Python</span>
+            <span>Java</span>
+            <span>React.js</span>
+            <span>Node.js</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Bootstrap</span>
+            <span>Git</span>
+            <span>GitHub</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div class="container contact-grid">
+          <div>
+            <div class="section-heading left-align">
+              <p class="eyebrow">Contact</p>
+              <h2>Let’s connect</h2>
+            </div>
+            <p>
+              I am always interested in opportunities to learn, collaborate, and build better web experiences.
+            </p>
+            <ul class="contact-list">
+              <li><strong>Email:</strong> <a href="mailto:pandeyvidit0@gmail.com">pandeyvidit0@gmail.com</a></li>
+              <li><strong>Phone:</strong> <a href="tel:+919236484334">+91 9236484334</a></li>
+              <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">linkedin.com</a></li>
+              <li><strong>GitHub:</strong> <a href="https://github.com/" target="_blank" rel="noopener noreferrer">github.com</a></li>
+            </ul>
+          </div>
+          <form id="contactForm" class="contact-form">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" />
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="Your email" />
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message"></textarea>
+
+            <button class="btn btn-primary" type="submit">Send Message</button>
+            <p class="form-message" id="formMessage" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© 2026 Vidit Pandey. All rights reserved.</p>
+        <a href="#home" class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
